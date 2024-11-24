@@ -1142,37 +1142,37 @@
 	\RequirePackage{amssymb} % Must be loaded before unicode-math
 	\RequirePackage[force]{filehook} % Fixes an error
 	\RequirePackage{unicode-math} % Math fonts in xetexorluatex
-	\setromanfont[ % Libertinus Serif font
-		Scale=1.04,
+	\setromanfont[
+		% Scale=1.04,
 		Extension      = .otf,
-		UprightFont    = *-Regular,
-		BoldFont       = *-Bold,
-		ItalicFont     = *-Italic,
-		BoldItalicFont = *-BoldItalic
-	]{LibertinusSerif}
-	\setsansfont[ % Libertinus Sans font
-		Scale=1,
-		Extension      = .pfb,
-		UprightFont    = *-Regular,
-		BoldFont       = *-Bold,
-		ItalicFont     = *-Italic,
-		BoldItalicFont = *-BoldOblique
-	]{LibertinusSans}
+		UprightFont    = *-regular,
+		BoldFont       = *-bold,
+		ItalicFont     = *-italic,
+		BoldItalicFont = *-bolditalic
+	]{texgyrebonum}
+	\setsansfont[
+		% Scale=1,
+		Extension      = .otf,
+		UprightFont    = *-regular,
+		BoldFont       = *-bold,
+		ItalicFont     = *-italic,
+		BoldItalicFont = *-bolditalic
+	]{texgyreheros}
 	\setmonofont[ % Libertinus Mono font
-		Scale=.89,
-		Extension      = .pfb,
-		UprightFont    = *-Regular,
-		BoldFont       = *-Bold,
-		ItalicFont     = *-Oblique,
-		BoldItalicFont = *-BoldOblique
-	]{LibertinusMono}
-	% \setmathfont[ % Libertinus Math font
-	% 	Extension 	   = .otf,
-	% 	UprightFont    = *-Regular
-	% 	% BoldFont       = *-Regular,
-	% 	% ItalicFont     = *-Regular,
-	% 	% BoldItalicFont = *-Regular
-	% ]{LibertinusMath}
+		% Scale=.89,
+		Extension      = .otf,
+		UprightFont    = *-regular,
+		BoldFont       = *-bold,
+		ItalicFont     = *-italic,
+		BoldItalicFont = *-bolditalic
+	]{texgyrecursor}
+	\setmathfont[ % Libertinus Math font
+		Extension 	   = .otf,
+		% UprightFont    = *-Regular
+		% BoldFont       = *-Regular,
+		% ItalicFont     = *-Regular,
+		% BoldItalicFont = *-Regular
+	]{texgyrebonum-math}
 	\ifluatex
 	\else
 		\RequirePackage{morewrites} % Fix some errors related to floats (not necessary with LuaLaTeX
