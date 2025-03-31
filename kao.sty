@@ -1143,32 +1143,15 @@
 	\RequirePackage[force]{filehook} % Fixes an error
 	\RequirePackage{unicode-math} % Math fonts in xetexorluatex
 	\setromanfont[ % Libertinus Serif font
-		Scale=1.04,
-		Extension      = .otf,
-		UprightFont    = *-Regular,
-		BoldFont       = *-Bold,
-		ItalicFont     = *-Italic,
-		BoldItalicFont = *-BoldItalic
-	]{LibertinusSerif}
+		Scale=1.04
+	]{Libertinus Serif}
 	\setsansfont[ % Libertinus Sans font
-		Scale=1,
-		Extension      = .pfb,
-		UprightFont    = *-Regular,
-		BoldFont       = *-Bold,
-		ItalicFont     = *-Italic,
-		BoldItalicFont = *-BoldOblique
-	]{LibertinusSans}
-	\setmonofont[ % Liberation Mono font
-		Scale=.89,
-		Extension      = .pfb,
-		UprightFont    = *-Regular,
-		BoldFont       = *-Bold,
-		ItalicFont     = *-Oblique,
-		BoldItalicFont = *-BoldOblique
-	]{LibertinusMono}
-	\setmathfont[ % Libertinus Math font
-		Extension 	   = .otf
-	]{LibertinusMath-Regular}
+		Scale=1
+	]{Libertinus Sans}
+	\setmonofont[ % Libertinus Mono font
+		Scale=.89
+	]{Liberation Mono}
+	\setmathfont{Libertinus Math} % Libertinus Math font
 	\ifluatex
 	\else
 		\RequirePackage{morewrites} % Fix some errors related to floats (not necessary with LuaLaTeX
