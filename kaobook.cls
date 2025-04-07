@@ -106,7 +106,7 @@
 	\renewcommand{\chapterlinesformat}[3]{%
 		\@hangfrom{##2}{##3}}
 	\renewcommand*{\chapterformat}{%
-		\mbox{\chapappifchapterprefix{\nobreakspace}\thechapter%
+		\mbox{\chapappifchapterprefix{\nobreakspace}\color{RWTHblue100}\fontspec{Libertinus Serif Initials}\thechapter%
 		\autodot\IfUsePrefixLine{}{\enskip}}}
 	\RedeclareSectionCommand[beforeskip=0cm,afterskip=10\vscale]{chapter}
 	\setlength{\mtocshift}{-1\vscale}
@@ -115,7 +115,7 @@
 % Gray bar
 \DeclareDocumentCommand{\chapterstylebar}{}{%
 	\renewcommand*{\chapterformat}{%
-		\mbox{\chapappifchapterprefix{\nobreakspace}\thechapter%
+		\mbox{\chapappifchapterprefix{\nobreakspace}\color{RWTHblue100}\fontspec{Libertinus Serif Initials}\thechapter%
 		\autodot\IfUsePrefixLine{}{\enskip}}%
 	}
 	\renewcommand{\chapterlinesformat}[3]{%
@@ -144,7 +144,7 @@
 }
 \DeclareDocumentCommand{\chapterstylelines}{}{%
 	\renewcommand*{\chapterformat}{%
-		\chapappifchapterprefix{\nobreakspace}\scalebox{3.5}{\thechapter\autodot}%
+		\chapappifchapterprefix{\nobreakspace}\scalebox{3.5}{\color{RWTHblue100}\fontspec{Libertinus Serif Initials}\thechapter\autodot}%
 	}%
 	\renewcommand\chapterlinesformat[3]{%
 		%\vspace*{-1cm}%
@@ -172,7 +172,7 @@
 \DeclareDocumentCommand{\chapterstylekao}{}{%
     \IfWideLayout{%
         \renewcommand*{\chapterformat}{%
-	    	\mbox{\chapappifchapterprefix{\nobreakspace}\scalebox{2.85}{\thechapter\autodot}}%
+	    	\mbox{\chapappifchapterprefix{\nobreakspace}\scalebox{2.85}{\color{RWTHblue100}\fontspec{Libertinus Serif Initials}\thechapter\autodot}}%
 	    }%
 	    \renewcommand\chapterlinesformat[3]{%
 	    	\vspace{3.5\vscale}%
@@ -200,7 +200,7 @@
 	    }%
     }{%
         \renewcommand*{\chapterformat}{%
-	    	\mbox{\chapappifchapterprefix{\nobreakspace}\scalebox{2.85}{\thechapter\autodot}}%
+	    	\mbox{\chapappifchapterprefix{\nobreakspace}\scalebox{2.85}{\color{RWTHblue100}\fontspec{Libertinus Serif Initials}\thechapter\autodot}}%
 	    }%
 	    \renewcommand\chapterlinesformat[3]{%
 	    	\vspace{3.5\vscale}%
