@@ -1142,18 +1142,12 @@
 	\RequirePackage{amssymb} % Must be loaded before unicode-math
 	\RequirePackage[force]{filehook} % Fixes an error
 	\RequirePackage{unicode-math} % Math fonts in xetexorluatex
-	\setromanfont[ % Libertinus Serif font
-		Scale=1.04
-	]{Libertinus Serif}
-	\setsansfont[ % Libertinus Sans font
-		Scale=1
-	]{Libertinus Sans}
-	\setmonofont[ % Libertinus Mono font
-		Scale=MatchLowercase
-	]{Liberation Mono}
-	\setmathfont[
-		Scale=MatchLowercase
-	]{Libertinus Math} % Libertinus Math font
+	\RequirePackage{newcomputermodern}
+	\RequirePackage[
+		ScaleRM=1.04,
+		mono=false,
+	]{libertinus}
+	\RequirePackage{liberationmono-ttf}
 	\setmathfont[range={"2A85}, Scale=MatchLowercase]{NewComputerModernMath} % \lessapprox
 	\ifluatex
 	\else
