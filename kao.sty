@@ -713,7 +713,7 @@
 % Set the global caption style
 \captionsetup{
 	format=margin, % Use the style previously declared
-        labelsep=colon,
+	labelsep=colon,
 	strut=no,%
 	%hypcap=true, % Links point to the top of the figure
 	singlelinecheck=false,%
@@ -1147,7 +1147,15 @@
 		ScaleRM=1.04,
 		mono=false,
 	]{libertinus}
-	\RequirePackage{liberationmono-ttf}
+	\setmonofont[
+		Scale=MatchLowercase, % a numeric value crashes minted!
+		SmallCapsFeatures={Renderer=Basic},
+		Extension=.ttf,
+		UprightFont=*-Regular,
+		ItalicFont=*-Italic,
+		BoldFont=*-Bold,
+		BoldItalicFont=*-BoldItalic
+	]{LiberationMono}
 	\setmathfont[range={"2A85}, Scale=MatchLowercase]{NewComputerModernMath} % \lessapprox
 	\ifluatex
 	\else
