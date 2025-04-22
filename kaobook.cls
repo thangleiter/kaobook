@@ -287,6 +287,7 @@
 
 % Set KOMA fonts for book-specific elements
 \addtokomafont{part}{\normalfont\scshape\bfseries}
+%\addtokomafont{partnumber}{\Huge\color{RWTHblue100}}
 \addtokomafont{partentry}{\normalfont\scshape\bfseries}
 \addtokomafont{chapter}{\normalfont\bfseries}
 \addtokomafont{chapterentry}{\normalfont\bfseries}
