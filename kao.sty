@@ -1137,6 +1137,13 @@
 %----------------------------------------------------------------------------------------
 %	ENCODING AND FONTS
 %----------------------------------------------------------------------------------------
+% Copied from classicthesis -->
+\RequirePackage{textcase} % for \MakeTextUppercase
+
+% Provide a hook for font customization, e.g., for arsclassica
+\newcommand{\ct@altfont}{}% \color{red}\sffamily
+\newcommand{\ct@caps}{\ct@altfont\scshape} % typesetting smallcaps
+% <--
 
 \newcommand{\kao@fontmethodModern}{%
 	\RequirePackage{amssymb} % Must be loaded before unicode-math
@@ -1175,9 +1182,27 @@
 }
 
 \ifthenelse%
-	{\equal{modern}{\kao@fontmethod}}{\kao@fontmethodModern}%
+	{\equal{modern}{\kao@fontmethod}}{%
+        \kao@fontmethodModern
+
+        % Copied from classicthesis -->
+        \microtypesetup{expansion=false}
+        \DeclareRobustCommand{\spacedallcaps}[1]{{\addfontfeature{LetterSpace=18.0}\ct@caps\MakeTextUppercase{#1}}}% WordSpace=1.8
+        \DeclareRobustCommand{\spacedlowsmallcaps}[1]{{\addfontfeatures{LetterSpace=14.0}\ct@caps\MakeTextLowercase{#1}}}% WordSpace=1.8
+        \DeclareRobustCommand{\spacedlowsmallcapsstyle}{\addfontfeatures{LetterSpace=14.0}\ct@caps\lowercase}
+		% <--
+	}%
 {\ifthenelse%
-	{\equal{tex}{\kao@fontmethod}}{\kao@fontmethodTex}%
+	{\equal{tex}{\kao@fontmethod}}{%
+	\kao@fontmethodTex
+
+	% Copied from classicthesis -->
+	\microtypesetup{protrusion=true,expansion=true}
+	\DeclareRobustCommand{\spacedallcaps}[1]{\textls[160]{\ct@caps\MakeTextUppercase{#1}}}
+	\DeclareRobustCommand{\spacedlowsmallcaps}[1]{\textls[80]{\ct@caps\MakeTextLowercase{#1}}}
+	\DeclareRobustCommand{\spacedlowsmallcapsstyle}{\ct@caps\lsstyle\lowercase}
+	% <--
+}%
 {
 	\PackageError{kao}{%
 		Invalid fontmethod choice \kao@fontmethod.%
