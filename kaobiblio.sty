@@ -62,10 +62,20 @@
 \AtEveryBibitem{
 	\clearfield{issn}
 	\clearfield{isbn}
-	\clearfield{archivePrefix}
-	\clearfield{arxivId}
 	\clearfield{pmid}
-%	\clearfield{eprint}
+    \ifentrytype{online}{%
+        % Case 1: online + doi → remove url and eprint
+        \iffieldundef{doi}{}{%
+            \clearfield{url}%
+            \clearfield{eprint}%
+        }%
+        % Case 2: online + no doi + eprint → remove url only
+        \iffieldundef{doi}{%
+            \iffieldundef{eprint}{}{%
+                \clearfield{url}%
+            }%
+        }{}%
+    }{}%
 %	\ifentrytype{online}{}{\ifentrytype{misc}{}{\clearfield{url}}}
 	\ifentrytype{book}{\clearfield{doi}}{}
 }
