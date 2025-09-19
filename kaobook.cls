@@ -108,7 +108,7 @@
 	\renewcommand*{\chapterformat}{%
 		\mbox{%
 			\chapappifchapterprefix{\nobreakspace}%
-			%\color{RWTHblue100}%
+			\color{RWTHblue100}%
 			\fontspec[BoldFont = {Libertinus Serif Initials}]{Libertinus Serif Initials}
 			\thechapter%
 			\autodot
@@ -124,7 +124,7 @@
 	\renewcommand*{\chapterformat}{%
 		\mbox{%
 			\chapappifchapterprefix{\nobreakspace}%
-			%\color{RWTHblue100}%
+			\color{RWTHblue100}%
 			\fontspec[BoldFont = {Libertinus Serif Initials}]{Libertinus Serif Initials}%
 			\thechapter%
 			\autodot%
@@ -159,7 +159,7 @@
 	\renewcommand*{\chapterformat}{%
 		\chapappifchapterprefix{\nobreakspace}%
 		\scalebox{3.5}{%
-			%\color{RWTHblue100}%
+			\color{RWTHblue100}%
 			\fontspec[BoldFont = {Libertinus Serif Initials}]{Libertinus Serif Initials}%
 			\thechapter%
 			\autodot%
@@ -194,7 +194,7 @@
 			\mbox{%
 				\chapappifchapterprefix{\nobreakspace}%
 				\scalebox{2.85}{%
-					%\color{RWTHblue100}%
+					\color{RWTHblue100}%
 					\fontspec[BoldFont = {Libertinus Serif Initials}]{Libertinus Serif Initials}%
 					\thechapter%
 					\autodot%
@@ -230,7 +230,7 @@
 			\mbox{%
 				\chapappifchapterprefix{\nobreakspace}%
 				\scalebox{2.85}{%
-					%\color{RWTHblue100}%
+					\color{RWTHblue100}%
 					\fontspec[BoldFont = {Libertinus Serif Initials}]{Libertinus Serif Initials}%
 					\thechapter%
 					\autodot%
