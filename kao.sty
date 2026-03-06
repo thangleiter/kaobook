@@ -650,14 +650,9 @@
 % Detect whether there is a caption in the current environment by switching the kaocaption toggle when \caption is called. If there is no caption, reset the floatsetup. Without this fix, the floatrow package will align the environment to the main text if there is a caption, but to the margin if there is no caption.
 \newtoggle{kaocaption}
 
-% Reset per environment
 \AddToHook{env/figure/begin}{\togglefalse{kaocaption}}
 \AddToHook{env/table/begin}{\togglefalse{kaocaption}}
 
-% Mark when a caption is used (works for starred/unstarred, optional args, etc.)
-\AddToHook{cmd/caption/after}{\toggletrue{kaocaption}}
-
-% End-of-environment behavior if there was no caption
 \AddToHook{env/figure/end}{%
   \iftoggle{kaocaption}{}{%
     \RawFloats\centering
@@ -667,6 +662,16 @@
   \iftoggle{kaocaption}{}{%
     \RawFloats\centering
   }%
+}
+
+% Scope caption detection to figure/table only, not globally
+\AddToHook{env/figure/begin}{%
+  \let\kaocaption@orig\caption
+  \renewcommand{\caption}{\toggletrue{kaocaption}\kaocaption@orig}%
+}
+\AddToHook{env/table/begin}{%
+  \let\kaocaption@orig\caption
+  \renewcommand{\caption}{\toggletrue{kaocaption}\kaocaption@orig}%
 }
 
 % Change the formatting of the captions
